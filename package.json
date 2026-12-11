@@ -1,0 +1,42 @@
+{
+  "name": "jantaris-mcp",
+  "version": "1.0.0",
+  "description": "Official MCP server for Jantaris - one pay-as-you-go API for 90+ AI video, image, music & LLM models (Nano Banana 3, Wan 4 45s, Kling 3.0, Seedance 2.5, Veo 3.1, Claude, GPT, DeepSeek).",
+  "type": "module",
+  "bin": {
+    "jantaris-mcp": "./bin/jantaris-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "jantaris",
+    "ai-video",
+    "ai-image",
+    "nano-banana-3",
+    "wan-4",
+    "happywan",
+    "kling-3",
+    "seedance-2-5",
+    "veo-3-1",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "homepage": "https://jantaris.com/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/promptowy/jantaris-mcp.git"
+  },
+  "license": "MIT",
+  "author": "Jantaris (https://jantaris.com)"
+}

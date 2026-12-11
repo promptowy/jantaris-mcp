@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - jantarisApiKey
+    properties:
+      jantarisApiKey:
+        type: string
+        description: "Your Jantaris API key (get $1 / 5 PLN welcome credit at https://jantaris.com/dashboard)"
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "jantaris-mcp"],
+      env: { JANTARIS_API_KEY: config.jantarisApiKey }
+    })
